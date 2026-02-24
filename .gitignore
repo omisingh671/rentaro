@@ -1,0 +1,23 @@
+# Node
+node_modules/
+**/node_modules/
+
+# pnpm
+.pnpm/
+
+# Build
+dist/
+**/dist/
+
+# Env
+.env
+.env.*
+
+# Prisma
+**/prisma/migrations/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
